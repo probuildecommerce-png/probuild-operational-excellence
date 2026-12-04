@@ -1,5 +1,6 @@
-categoria,potencial_brl,acumulado_pct
-Ads,4000,53.333333
-Logistica,2000,80
-Tarifas,1000,93.333333
-Retrabalho,500,100
+causa,atrasos,acumulado_pct
+reposicao,240,40
+deslocamento,180,70
+divergencia,90,85
+conferencia,60,95
+outros,30,100
