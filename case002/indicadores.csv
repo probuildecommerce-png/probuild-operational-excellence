@@ -1,0 +1,7 @@
+indicador,baseline,meta
+pedidos,5000,5000
+posicoes_corretas,455,495
+posicoes_auditadas,500,500
+expedicoes_pontuais,4400,4900
+picking_min_por_pedido,12,7
+custo_brl,75000,60000
