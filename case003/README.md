@@ -1,0 +1,3 @@
+# Case 003 — Warehouse Operational Excellence
+
+Academic portfolio identity GB003; technical project GB001. Open [dashboard](index.html). Synthetic data only. 22,000 aggregate orders; modeled PE-001 relative reduction 67.39%; 97.50% simulated MSA agreement; Linux regression 26/26; Windows UAT 8/8 reported by the owner. No claim of real operational gains or certification. The browser demo is independent of the Python/SQLite engine. [Evidence register](EVIDENCIAS.md). All rights reserved for the author’s own material. No open-source license is granted. Academic publication authorized; technical acceptance remains conditional.
